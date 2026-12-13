@@ -11,7 +11,7 @@ Mục tiêu là tìm các cặp ngày có tập hợp các mặt hàng được 
 ```text
 pyspark-minhashlsh-similarity/
 ├── notebooks/
-│   └── Task03.ipynb    # Notebook cài đặt, thực nghiệm và trực quan hóa
+│   └── minhash_similarit.ipynb    # Notebook cài đặt, thực nghiệm và trực quan hóa
 └── README.md
 ```
 
